@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.2.7 — 2026-12-03
+
+- 成员插件依赖全部对齐 npm 最新版（16 个组件逐个 `npm view` 实测，共更新 7 条）：
+  - `dsh-agent-team-auto-orchestrator` `^1.5.14` → `^1.5.18`
+  - `dsh-archive-favorites-forge` `^1.0.3` → `^1.6.0`（跨大版本，1.6.0 起 peer 范围改为分段区间）
+  - `dsh-artifact-linker` `^0.5.8` → `^0.5.9`（0.x caret 只覆盖 0.5.x，必须改范围）
+  - `dsh-deepseek-web-free` `^1.0.45` → `^1.0.46`
+  - `dsh-schedule-calendar` `^1.1.27` → `^1.1.28`
+  - `dsh-sidebar-media-player` `^1.0.6` → `^1.6.41`（跨度较大；新版要求内核 `>=0.2.2-rc.1`）
+  - `dsh-skill-browser` `^2.2.49` → `^2.2.54`
+- 其余 9 条（`dsh-browser-hub` / `dsh-chat-image-lightbox` / `dsh-console-sentinel` / `dsh-font-enhancer` / `dsh-lit-fetch` / `dsh-model-fold` / `dsh-piliaurora-wall` / `dsh-todo-float-ball` / `dsh-voice-alert`）已是 npm 最新版，维持不变。
+- 兼容性核实：7 个新版本均未被 npm 标记 deprecated，`engines.dsh` 最低要求为 `>=0.2.2-rc.2`（orchestrator），均被实装内核 `0.2.3-alpha.2` 满足；node `engines` 统一 `^22.19.0 || >=24.0.0`。
+- `cordis.patch.yml` 按设计不写版本 pin，公开 16 条 entry（`suite-` 前缀）不变；本地含私有 `dsh-skill-guard` 共 17 条，发布前由 `scripts/strip-private.mjs --stage` 剥离。
+- 修正文档与实现不一致：`cordis.patch.yml` 头部注释与 README/README_EN 原先都写「本包不写任何 `config:` 覆盖」，但 `suite-agent-team-auto-orchestrator` 实际带团队硬门参数（`injectLaw` / `enforceTeamGate` / `gateMaxStrikes` / `gateMaxParallel` / `gateDomains`）。现三处统一改为「默认不写，orchestrator 为唯一例外」。
+- 修正 `cordis.patch.yml` 注释里残留的旧计数（`15 个独立子包` / `15 条 entry` / `本地第 16 条`），统一为 16 条公开 + 1 条私有。
+- `locale/zh.json`、`locale/en.json` 从 v0.2.5 / 15 个补到 v0.2.7 / 16 个，并补上漏列的第 16 个组件（`dsh-piliaurora-wall` B 站视频墙）；README_EN 组件表标题 `Components (15)` 同步改为 `(16)`；README / README_EN 版本号 5 处、package.json description 组件清单同步。
+- 产物自检：`strip-private --stage` + `prepublish-check --dir .private-build/stage` 输出 PASS，`npm pack --dry-run` 文件清单与 `files` 白名单一致。
+
 ## 0.2.6 — 2026-11-27
 
 - 新增第 16 个公开组件 `dsh-piliaurora-wall`（`^0.2.6`）：PiliAurora 视频墙，在右侧边栏以面板页签形式提供 B 站视频墙。`cordis.patch.yml` 加 `suite-piliaurora-wall` entry，公开包从 15 条扩到 16 条（本地含私有 `dsh-skill-guard` 共 17 条，发布前由 `scripts/strip-private.mjs --stage` 剥离）。

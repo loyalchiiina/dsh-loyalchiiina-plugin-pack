@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       dsh-agent-team-auto-orchestrator:
-        specifier: ^1.5.14
-        version: 1.5.14
+        specifier: ^1.5.18
+        version: 1.5.18
       dsh-archive-favorites-forge:
-        specifier: ^1.0.3
-        version: 1.0.3
+        specifier: ^1.6.0
+        version: 1.6.0
       dsh-artifact-linker:
-        specifier: ^0.5.8
-        version: 0.5.8
+        specifier: ^0.5.9
+        version: 0.5.9
       dsh-browser-hub:
         specifier: ^0.2.16
         version: 0.2.16
@@ -27,8 +27,8 @@ importers:
         specifier: ^1.4.3
         version: 1.4.3
       dsh-deepseek-web-free:
-        specifier: ^1.0.45
-        version: 1.0.45(bare-buffer@3.7.3)
+        specifier: ^1.0.46
+        version: 1.0.46(bare-buffer@3.7.3)
       dsh-font-enhancer:
         specifier: ^1.5.16
         version: 1.5.16
@@ -42,14 +42,14 @@ importers:
         specifier: ^0.2.6
         version: 0.2.6
       dsh-schedule-calendar:
-        specifier: ^1.1.27
-        version: 1.1.27
+        specifier: ^1.1.28
+        version: 1.1.28
       dsh-sidebar-media-player:
-        specifier: ^1.0.6
-        version: 1.0.6
+        specifier: ^1.6.41
+        version: 1.6.41
       dsh-skill-browser:
-        specifier: ^2.2.49
-        version: 2.2.49
+        specifier: ^2.2.54
+        version: 2.2.54
       dsh-todo-float-ball:
         specifier: ^1.0.1
         version: 1.0.1
@@ -375,19 +375,19 @@ packages:
   domutils@3.2.2:
     resolution: {integrity: sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==}
 
-  dsh-agent-team-auto-orchestrator@1.5.14:
-    resolution: {integrity: sha512-2TMkjHlbXE5htUzqmfJc1GkAqqXnAO2XuYoXHI0WU6ZWzrkk72RPpw75x5+99z1FgCRrtNoOlw3RS6Z5gjEWTw==}
+  dsh-agent-team-auto-orchestrator@1.5.18:
+    resolution: {integrity: sha512-8JVywuXZNtkKDFQtkJ4GBP5x40YfmWsWWeOyxjufugB4kAM9seHfiQJIMPRk2ndDr3v1npcCiLXE4cOgrApYvw==}
     engines: {dsh: '>=0.2.2-rc.2', node: ^22.19.0 || >=24.0.0}
 
-  dsh-archive-favorites-forge@1.0.3:
-    resolution: {integrity: sha512-ZKFaT/60hu3I63oWbm3Tmfx+wiH94Or9Z7ZmHjUT6QB9EXQpyzR7mMdovtOnT+Ao7scsvCEyOyFR/u17VYrapQ==}
+  dsh-archive-favorites-forge@1.6.0:
+    resolution: {integrity: sha512-D4nr+4HQNP2pW5379r4qnx9MDOiL/siMpAuYrPvjb79Tx1XFXM2AJB79IxfX3dTAfQ8t6CCWa2Jw2OgCvzWHDA==}
     engines: {node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
       '@deepseek-ai/dsh': '>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1'
 
-  dsh-artifact-linker@0.5.8:
-    resolution: {integrity: sha512-8PGkJmOJCkHal9iyhbIpTFGziHwH5576mywUCbiXCPOxDV0o8XXkh6rzeLQzrrBZp/Mq+zivkEp7K8kStH0JVw==}
+  dsh-artifact-linker@0.5.9:
+    resolution: {integrity: sha512-3oNMNeISW0HCJFr0q1Qu7TGo8lNJcThl6jCEpbkj/AtBCtXl8Nx+51ijWFQwTPFGQJmkr1r1sAgkXHXKUXpZbQ==}
     engines: {dsh: '>=0.2.1-rc.3', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
@@ -412,8 +412,8 @@ packages:
       '@deepseek-ai/dsh-tools': '>=0.1.5-rc.2'
       '@deepseek-ai/schemastery': '>=3.18.0'
 
-  dsh-deepseek-web-free@1.0.45:
-    resolution: {integrity: sha512-OObF0ERo32WDEiZN01iygjZ6nhXyTye3uiCtuPccG9/TfOCWhX9/v/M2BXuvhR6HENsN8PiKLAdAncnrlNd8gQ==}
+  dsh-deepseek-web-free@1.0.46:
+    resolution: {integrity: sha512-cuB4rMEkzQwVyu3/8H8bhDTMmnHUP6kNqM7BrOVL22eF9YZxCj+o/EpIcgMgHqTjqMwuF7z9H/jO0iL/Y38bbA==}
     engines: {node: ^22.19.0 || >=24.0.0}
     hasBin: true
     peerDependencies:
@@ -472,8 +472,8 @@ packages:
     resolution: {integrity: sha512-uHPUtHPNWxZDXO3MbhKplOeP+vNH3nN4ycT704Cnr+YE+uiZhI8QL2T4wBQE3rtpHf5iNb8LAQDpU4MJKAB25A==}
     engines: {dsh: '>=0.2.2-0 <0.3.0', node: ^22.19.0 || >=24.0.0}
 
-  dsh-schedule-calendar@1.1.27:
-    resolution: {integrity: sha512-+dGUqz9AOQ6GowfPSeW1CEAm/1BFB3iAqZlKriKSS4sUFdM/y9dYCUXOECkRBQWywHMTsMUrH9LpMilSbI6XIg==}
+  dsh-schedule-calendar@1.1.28:
+    resolution: {integrity: sha512-zMYGi1Cjlo5IH0YLwqtOwcqXEtTMUfYgetu9nCdJ7Mr/qWRspR0YOZ9dMO3Scu45FPqNjzqJR6AsjuJEHBWyTw==}
     engines: {dsh: '>=0.2.2-0 <0.3.0', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/dsh': '>=0.2.2-0 <0.3.0'
@@ -481,15 +481,15 @@ packages:
       '@deepseek-ai/dsh':
         optional: true
 
-  dsh-sidebar-media-player@1.0.6:
-    resolution: {integrity: sha512-jKNVVNonFDQBSDocAU0YS2vBLLc8tz/fBC2XPkGrn1nxZrgQvqqKL1oIOUjFOu9p4id109tt5oHU4IXzji/vRA==}
+  dsh-sidebar-media-player@1.6.41:
+    resolution: {integrity: sha512-DnnHS3iSa9Eawc9G454ywQiSosrMz+R52VWrW9OUzF5MQemrsdaQqa7/9Rqaiz1tj+DsHeKno+vyS/j9V1kKtg==}
     engines: {dsh: '>=0.2.2-rc.1', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
       '@deepseek-ai/dsh': '>=0.2.2-rc.1'
 
-  dsh-skill-browser@2.2.49:
-    resolution: {integrity: sha512-UkwzEpSX1oNx4jQaf3BvX6585mPNE2K7mzNWfGVtsIecpakocORsraTAo/s5lbX39QhKl/xcE1usGvNk4e6xdQ==}
+  dsh-skill-browser@2.2.54:
+    resolution: {integrity: sha512-kX2GCenG1zYAeGEtH1amxXY9q1bDdxZKtpra3Fjf5ZCmU5vQIPXQHh75kFDOyfFJiDmIR0A/g81HzWPKWsLEMA==}
     engines: {dsh: '>=0.1.7-rc.1', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
@@ -1099,11 +1099,11 @@ snapshots:
       domelementtype: 2.3.0
       domhandler: 5.0.3
 
-  dsh-agent-team-auto-orchestrator@1.5.14: {}
+  dsh-agent-team-auto-orchestrator@1.5.18: {}
 
-  dsh-archive-favorites-forge@1.0.3: {}
+  dsh-archive-favorites-forge@1.6.0: {}
 
-  dsh-artifact-linker@0.5.8: {}
+  dsh-artifact-linker@0.5.9: {}
 
   dsh-browser-hub@0.2.16: {}
 
@@ -1115,7 +1115,7 @@ snapshots:
 
   dsh-console-sentinel@1.4.3: {}
 
-  dsh-deepseek-web-free@1.0.45(bare-buffer@3.7.3):
+  dsh-deepseek-web-free@1.0.46(bare-buffer@3.7.3):
     dependencies:
       '@puppeteer/browsers': 2.13.2(bare-buffer@3.7.3)
       ws: 8.23.0
@@ -1135,15 +1135,15 @@ snapshots:
 
   dsh-piliaurora-wall@0.2.6: {}
 
-  dsh-schedule-calendar@1.1.27:
+  dsh-schedule-calendar@1.1.28:
     dependencies:
       imapflow: 2.12.2
       mailparser: 3.15.0
       solarlunar: 3.1.0
 
-  dsh-sidebar-media-player@1.0.6: {}
+  dsh-sidebar-media-player@1.6.41: {}
 
-  dsh-skill-browser@2.2.49: {}
+  dsh-skill-browser@2.2.54: {}
 
   dsh-todo-float-ball@1.0.1: {}
 
