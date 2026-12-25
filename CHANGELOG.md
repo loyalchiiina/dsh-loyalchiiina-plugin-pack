@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.9 — 2026-12-25
+
+- 成员插件依赖全部改为 npm `latest` 标签：安装时按 registry 的 latest dist-tag 解析，永远安装最新发布版本，不再在包里写死 `^x.y.z`。
+- 已按 npm latest 全量核对 16 个组件：`dsh-agent-team-auto-orchestrator 1.5.18`、`dsh-archive-favorites-forge 1.9.3`、`dsh-artifact-linker 0.5.9`、`dsh-browser-hub 0.2.16`、`dsh-chat-image-lightbox 1.11.43`、`dsh-console-sentinel 1.4.3`、`dsh-deepseek-web-free 1.0.49`、`dsh-font-enhancer 1.5.25`、`dsh-lit-fetch 1.1.2`、`dsh-model-fold 1.0.33`、`dsh-piliaurora-wall 0.2.7`、`dsh-schedule-calendar 1.1.32`、`dsh-sidebar-media-player 1.6.50`、`dsh-skill-browser 2.5.3`、`dsh-todo-float-ball 1.3.17`、`dsh-voice-alert 0.4.29`。
+- 包版本 `0.2.8` → `0.2.9`；package.json、公开清单、README / README_EN、locale 的中英文描述和版本号同步。
+- 适配内核声明统一为 `≥0.3.0（当前 0.4.0-alpha.1）`；`cordis.patch.yml` 的 16 条公开 entry 不变。
+
 ## 0.2.7 — 2026-12-03
 
 - 成员插件依赖全部对齐 npm 最新版（16 个组件逐个 `npm view` 实测，共更新 7 条）：

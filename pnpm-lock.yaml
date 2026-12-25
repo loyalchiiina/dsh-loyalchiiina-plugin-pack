@@ -9,52 +9,52 @@ importers:
   .:
     dependencies:
       dsh-agent-team-auto-orchestrator:
-        specifier: ^1.5.18
+        specifier: latest
         version: 1.5.18
       dsh-archive-favorites-forge:
-        specifier: ^1.6.0
-        version: 1.6.0
+        specifier: latest
+        version: 1.9.3
       dsh-artifact-linker:
-        specifier: ^0.5.9
+        specifier: latest
         version: 0.5.9
       dsh-browser-hub:
-        specifier: ^0.2.16
+        specifier: latest
         version: 0.2.16
       dsh-chat-image-lightbox:
-        specifier: ^1.9.6
-        version: 1.9.6
+        specifier: latest
+        version: 1.11.43
       dsh-console-sentinel:
-        specifier: ^1.4.3
+        specifier: latest
         version: 1.4.3
       dsh-deepseek-web-free:
-        specifier: ^1.0.46
-        version: 1.0.46(bare-buffer@3.7.3)
+        specifier: latest
+        version: 1.0.49(bare-buffer@3.7.3)
       dsh-font-enhancer:
-        specifier: ^1.5.16
-        version: 1.5.16
+        specifier: latest
+        version: 1.5.25
       dsh-lit-fetch:
-        specifier: ^1.0.8
-        version: 1.0.8
+        specifier: latest
+        version: 1.1.2
       dsh-model-fold:
-        specifier: ^1.0.26
-        version: 1.0.26
+        specifier: latest
+        version: 1.0.33
       dsh-piliaurora-wall:
-        specifier: ^0.2.6
-        version: 0.2.6
+        specifier: latest
+        version: 0.2.7
       dsh-schedule-calendar:
-        specifier: ^1.1.28
-        version: 1.1.28
+        specifier: latest
+        version: 1.1.32
       dsh-sidebar-media-player:
-        specifier: ^1.6.41
-        version: 1.6.41
+        specifier: latest
+        version: 1.6.50
       dsh-skill-browser:
-        specifier: ^2.2.54
-        version: 2.2.54
+        specifier: latest
+        version: 2.5.3
       dsh-todo-float-ball:
-        specifier: ^1.0.1
-        version: 1.0.1
+        specifier: latest
+        version: 1.3.17
       dsh-voice-alert:
-        specifier: ^0.4.29
+        specifier: latest
         version: 0.4.29
 
 packages:
@@ -379,12 +379,12 @@ packages:
     resolution: {integrity: sha512-8JVywuXZNtkKDFQtkJ4GBP5x40YfmWsWWeOyxjufugB4kAM9seHfiQJIMPRk2ndDr3v1npcCiLXE4cOgrApYvw==}
     engines: {dsh: '>=0.2.2-rc.2', node: ^22.19.0 || >=24.0.0}
 
-  dsh-archive-favorites-forge@1.6.0:
-    resolution: {integrity: sha512-D4nr+4HQNP2pW5379r4qnx9MDOiL/siMpAuYrPvjb79Tx1XFXM2AJB79IxfX3dTAfQ8t6CCWa2Jw2OgCvzWHDA==}
-    engines: {node: ^22.19.0 || >=24.0.0}
+  dsh-archive-favorites-forge@1.9.3:
+    resolution: {integrity: sha512-KhX14MCwmkliaDKzqVyvESYEG1TwLWFN7o2EoZ/LSVs2hHgLcCcYxIj+DTUg6zTX0AEJ7cDD45+4H+/4Hkv2xA==}
+    engines: {dsh: '>=0.2.3-alpha.4', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
-      '@deepseek-ai/dsh': '>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1'
+      '@deepseek-ai/dsh': '>=0.1.7-rc.1'
 
   dsh-artifact-linker@0.5.9:
     resolution: {integrity: sha512-3oNMNeISW0HCJFr0q1Qu7TGo8lNJcThl6jCEpbkj/AtBCtXl8Nx+51ijWFQwTPFGQJmkr1r1sAgkXHXKUXpZbQ==}
@@ -397,12 +397,12 @@ packages:
     resolution: {integrity: sha512-pU8xVIghbg45T1JVR4dAO5PcKYCq3xwMvOMPwIy3Sb9XLgwxufaP2v+F+G79sfjY1KTvgnqlOp59rjdbO0gk5w==}
     engines: {node: '>=20'}
 
-  dsh-chat-image-lightbox@1.9.6:
-    resolution: {integrity: sha512-rU8L/zpxNmmjcfaMziHaeLI6QsUmNiE743wsms/MW0C3+WpX3p8ti4MpseL+ZmC80/t5ruIXolmb7jPeC02NyQ==}
-    engines: {dsh: '>=0.1.7-0 <0.3.0', node: ^22.19.0 || >=24.0.0}
+  dsh-chat-image-lightbox@1.11.43:
+    resolution: {integrity: sha512-uyjKcH+UJJfaZHhHIJ4gEzz0kgPtf5j9XKpH62KNvo4rQLpNcem3S+ayE1BbdPnwmTsaVN/3I8cF1sNTY9iFoA==}
+    engines: {dsh: '>=0.1.7-0', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
-      '@deepseek-ai/dsh': '>=0.1.7-0 <0.3.0'
+      '@deepseek-ai/dsh': '>=0.1.7-0'
 
   dsh-console-sentinel@1.4.3:
     resolution: {integrity: sha512-zVDXjXDnk+wJUajEZhCp0gL6LRB2KwMhirjAxJovR3MeTfEQ84AInCalZYZbSgTenh5VEbWl8f1u+2WLhfy7nQ==}
@@ -412,18 +412,18 @@ packages:
       '@deepseek-ai/dsh-tools': '>=0.1.5-rc.2'
       '@deepseek-ai/schemastery': '>=3.18.0'
 
-  dsh-deepseek-web-free@1.0.46:
-    resolution: {integrity: sha512-cuB4rMEkzQwVyu3/8H8bhDTMmnHUP6kNqM7BrOVL22eF9YZxCj+o/EpIcgMgHqTjqMwuF7z9H/jO0iL/Y38bbA==}
-    engines: {node: ^22.19.0 || >=24.0.0}
+  dsh-deepseek-web-free@1.0.49:
+    resolution: {integrity: sha512-MG/KBgiOHkCGGwp06JRrkGH2lg96ah/PdUBb68njVv+IsOri7C7cUxOWWgQkCmCvC0mHX2r38jiUt8Q0lw7a1A==}
+    engines: {dsh: '>=0.2.0-rc.1', node: ^22.19.0 || >=24.0.0}
     hasBin: true
     peerDependencies:
       '@deepseek-ai/cordis': '>=4.0.1 <5.0.0-0 || >=4.0.5-alpha.1 <5.0.0-0'
-      '@deepseek-ai/dsh-commands': '>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0'
-      '@deepseek-ai/dsh-credentials': '>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0'
-      '@deepseek-ai/dsh-home-paths': '>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0'
-      '@deepseek-ai/dsh-host-webserver': '>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0'
-      '@deepseek-ai/dsh-llm': '>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0'
-      '@deepseek-ai/dsh-settings': '>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0'
+      '@deepseek-ai/dsh-commands': '>=0.1.7-rc.1'
+      '@deepseek-ai/dsh-credentials': '>=0.1.7-rc.1'
+      '@deepseek-ai/dsh-home-paths': '>=0.1.7-rc.1'
+      '@deepseek-ai/dsh-host-webserver': '>=0.1.7-rc.1'
+      '@deepseek-ai/dsh-llm': '>=0.1.7-rc.1'
+      '@deepseek-ai/dsh-settings': '>=0.1.7-rc.1'
       '@deepseek-ai/schemastery': '>=3.18.1 <4.0.0-0 || >=3.18.5-alpha.1 <4.0.0-0'
       react: ^18.2.0
     peerDependenciesMeta:
@@ -446,65 +446,65 @@ packages:
       react:
         optional: true
 
-  dsh-font-enhancer@1.5.16:
-    resolution: {integrity: sha512-/KmlEWwk//7v99rWVFp3d1CRRWYpd/H6L3p3ngxHYtNPUqZVo1GMWoxws6wvKNA6KQ3d75OZa9iHB/kmmuMquw==}
+  dsh-font-enhancer@1.5.25:
+    resolution: {integrity: sha512-gXpknaVJRllqu5z4hNeYSfCWEzkO8Iynvb0J3tmIP4RkfYRzE5m4LciStk5V5H2VstxWtcXDK6OZppiXtciA5Q==}
     engines: {dsh: '>=0.1.7-rc.1', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
       '@deepseek-ai/dsh': '>=0.1.7-rc.1'
 
-  dsh-lit-fetch@1.0.8:
-    resolution: {integrity: sha512-90YOedCzUDhPbxAQKhtepDvdHe6KQdQMlfV3TZqgw28EhGZ6guMxbSYk6IaZF1nsRQCF/rWHuiW9Y3+12AER3Q==}
+  dsh-lit-fetch@1.1.2:
+    resolution: {integrity: sha512-ezLq8EyKQvgxfVby7fdtDmtX11fiuD03754BbT23QaOZ8oONMpLsG7oRR9hetanAAwEq1//nyaY99Nam0YR4OA==}
     engines: {node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
       '@deepseek-ai/dsh': '>=0.1.7-rc.1'
-      '@deepseek-ai/dsh-tools': ^0.1.7-rc.1 || ^0.2.0-rc.1
+      '@deepseek-ai/dsh-tools': '>=0.1.7-rc.1'
 
-  dsh-model-fold@1.0.26:
-    resolution: {integrity: sha512-5I0FNl4USzqQmvdumscFd864VYGQtIX23YYDh4ezI4bJTd21gmnEAqI0uZsqesf9ReOalpQiCeghSK5IAnuotw==}
+  dsh-model-fold@1.0.33:
+    resolution: {integrity: sha512-ha4FN4i/67f9zmTMUv0t2LCrFPG/2iy1V7pJbseiyiFHcn70QIMIXRv2PRcHprHzX3xARyn2hC4wrNEAVKhmmw==}
     engines: {dsh: '>=0.1.7-rc.1', node: '>=18'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
       '@deepseek-ai/dsh': '>=0.1.7-rc.1'
 
-  dsh-piliaurora-wall@0.2.6:
-    resolution: {integrity: sha512-uHPUtHPNWxZDXO3MbhKplOeP+vNH3nN4ycT704Cnr+YE+uiZhI8QL2T4wBQE3rtpHf5iNb8LAQDpU4MJKAB25A==}
-    engines: {dsh: '>=0.2.2-0 <0.3.0', node: ^22.19.0 || >=24.0.0}
+  dsh-piliaurora-wall@0.2.7:
+    resolution: {integrity: sha512-Dy8H5u7AeiQnJYoscDhjTjWLIlxSBCzVPdweK98GIhxa1iCkbc7fHm+T+eL8qoH7iWiNdjBrVBzpFppX/CSUYA==}
+    engines: {dsh: '>=0.2.2-0', node: ^22.19.0 || >=24.0.0}
 
-  dsh-schedule-calendar@1.1.28:
-    resolution: {integrity: sha512-zMYGi1Cjlo5IH0YLwqtOwcqXEtTMUfYgetu9nCdJ7Mr/qWRspR0YOZ9dMO3Scu45FPqNjzqJR6AsjuJEHBWyTw==}
-    engines: {dsh: '>=0.2.2-0 <0.3.0', node: ^22.19.0 || >=24.0.0}
+  dsh-schedule-calendar@1.1.32:
+    resolution: {integrity: sha512-eo357LglIXW3SY99I2nAnmConA9YNDzXJYUx76S1a4syqOgXP7Xhi85ot/mC1tpN940HychuVG9KcdW0Wdq1CA==}
+    engines: {dsh: '>=0.2.2-0', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
-      '@deepseek-ai/dsh': '>=0.2.2-0 <0.3.0'
+      '@deepseek-ai/dsh': '>=0.2.2-0'
     peerDependenciesMeta:
       '@deepseek-ai/dsh':
         optional: true
 
-  dsh-sidebar-media-player@1.6.41:
-    resolution: {integrity: sha512-DnnHS3iSa9Eawc9G454ywQiSosrMz+R52VWrW9OUzF5MQemrsdaQqa7/9Rqaiz1tj+DsHeKno+vyS/j9V1kKtg==}
+  dsh-sidebar-media-player@1.6.50:
+    resolution: {integrity: sha512-rHV2YB5uuBWaDtfK5xBJn6Zzq7xmzQtM2ugeO5QUlm2j+4vUbDLVnZ9r/GFGdHt2njV9dFzj5M8JxPqiy2SPvw==}
     engines: {dsh: '>=0.2.2-rc.1', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
       '@deepseek-ai/dsh': '>=0.2.2-rc.1'
 
-  dsh-skill-browser@2.2.54:
-    resolution: {integrity: sha512-kX2GCenG1zYAeGEtH1amxXY9q1bDdxZKtpra3Fjf5ZCmU5vQIPXQHh75kFDOyfFJiDmIR0A/g81HzWPKWsLEMA==}
-    engines: {dsh: '>=0.1.7-rc.1', node: ^22.19.0 || >=24.0.0}
+  dsh-skill-browser@2.5.3:
+    resolution: {integrity: sha512-H0DEeUbgiHTr6vr1QLVaudbZ7vcJKcPeNBmBKx75k1UFZEcv1pPTIsfBIZxP/6hC11X/j9yXnB83Qx/zXL1/Tg==}
+    engines: {dsh: '>=0.3.0-rc.4', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
-      '@deepseek-ai/dsh': '>=0.1.7-rc.1'
-      '@deepseek-ai/dsh-llm': ^0.1.7-rc.1 || ^0.2.0-rc.1
+      '@deepseek-ai/dsh': '>=0.3.0-rc.4'
+      '@deepseek-ai/dsh-llm': '>=0.1.7-rc.1'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-llm':
         optional: true
 
-  dsh-todo-float-ball@1.0.1:
-    resolution: {integrity: sha512-YGz2HDsr146ypvB9lm/GHA6Izukr5Zv3omlNL/jiveppt/CreSAIYB3cLZV3YVbRF02s7E8wS49j8hGWOVnY6A==}
-    engines: {dsh: '>=0.2.3-0', node: ^22.19.0 || >=24.0.0}
+  dsh-todo-float-ball@1.3.17:
+    resolution: {integrity: sha512-Pml1uOjkrdvezwl1/NmhdC1exy27N+5EDOWD7etNkPTwb6n5AOjPEoSTpRmhnOq5h9TrUccNwVQ/lmo70TzzPQ==}
+    engines: {dsh: '>=0.2.3-0 || >=0.3.0-0', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
-      '@deepseek-ai/dsh': '>=0.2.3-0'
+      '@deepseek-ai/dsh': '>=0.2.3-0 || >=0.3.0-0'
 
   dsh-voice-alert@0.4.29:
     resolution: {integrity: sha512-FBR2zFNKvW+OHFtwMNEbOwtxg8trhx4U6Q77P4EP6Dv+aselw/STEd3T0gnRxKNGeI6tyWegfgclCcJg+GnzrA==}
@@ -1101,13 +1101,13 @@ snapshots:
 
   dsh-agent-team-auto-orchestrator@1.5.18: {}
 
-  dsh-archive-favorites-forge@1.6.0: {}
+  dsh-archive-favorites-forge@1.9.3: {}
 
   dsh-artifact-linker@0.5.9: {}
 
   dsh-browser-hub@0.2.16: {}
 
-  dsh-chat-image-lightbox@1.9.6:
+  dsh-chat-image-lightbox@1.11.43:
     dependencies:
       sharp: 0.35.5
     transitivePeerDependencies:
@@ -1115,7 +1115,7 @@ snapshots:
 
   dsh-console-sentinel@1.4.3: {}
 
-  dsh-deepseek-web-free@1.0.46(bare-buffer@3.7.3):
+  dsh-deepseek-web-free@1.0.49(bare-buffer@3.7.3):
     dependencies:
       '@puppeteer/browsers': 2.13.2(bare-buffer@3.7.3)
       ws: 8.23.0
@@ -1127,25 +1127,25 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  dsh-font-enhancer@1.5.16: {}
+  dsh-font-enhancer@1.5.25: {}
 
-  dsh-lit-fetch@1.0.8: {}
+  dsh-lit-fetch@1.1.2: {}
 
-  dsh-model-fold@1.0.26: {}
+  dsh-model-fold@1.0.33: {}
 
-  dsh-piliaurora-wall@0.2.6: {}
+  dsh-piliaurora-wall@0.2.7: {}
 
-  dsh-schedule-calendar@1.1.28:
+  dsh-schedule-calendar@1.1.32:
     dependencies:
       imapflow: 2.12.2
       mailparser: 3.15.0
       solarlunar: 3.1.0
 
-  dsh-sidebar-media-player@1.6.41: {}
+  dsh-sidebar-media-player@1.6.50: {}
 
-  dsh-skill-browser@2.2.54: {}
+  dsh-skill-browser@2.5.3: {}
 
-  dsh-todo-float-ball@1.0.1: {}
+  dsh-todo-float-ball@1.3.17: {}
 
   dsh-voice-alert@0.4.29: {}
 
